@@ -68,3 +68,6 @@ Includes CRUD operations for posts and comments.
    npm run build
    ```
    The build files will be in the dist/ folder.
+
+## Demo
+https://social-dashboard-one-omega.vercel.app/
